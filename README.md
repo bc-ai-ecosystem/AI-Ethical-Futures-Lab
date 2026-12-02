@@ -1,7 +1,8 @@
 # AI Ethical Futures Lab
 This repository contains records and information created by the Lab or about the Lab.
 
-See [BC+AI Community Page](https://bc-ai.ca/communities/futures-lab)
+## About
+See the Lab's [BC+AI Community](https://bc-ai.ca/communities/futures-lab) webpage.
 
 ## Our ethics (so far)
 - This a public repository so it does not contain private records or communications.
