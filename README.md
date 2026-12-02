@@ -30,4 +30,7 @@ This Lab is one of several [BC+AI Community](https://bc-ai.ca/communities/future
 ## Lab website
 Periodic snapshots of the Lab's page on the BC+AI website.
 
+## AI Usage
+Claude Fable 5.2 was used to help organize this repository. All content is human-written.
+
 
