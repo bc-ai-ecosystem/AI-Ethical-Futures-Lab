@@ -34,7 +34,7 @@ What of because of this group, 100,000 people now understand the value of their 
 - **David (2026-12-03)**: ISACA and DAMA would whole heartedly back this ❤️
 
 
-## Goal: Canada leads on ethical AI literacy and actions
+## Goal: Canada leads on ethical AI literacy and action
 
 **Catherine (2026-12-03)**:
 
