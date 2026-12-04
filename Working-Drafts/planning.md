@@ -8,7 +8,10 @@ We are experimenting with the best setup for document collaboration that maintai
 
 *Last modified 2026-12-04*
 
-# Lab ideas
+- **Fiann (2026-12-04)**: There is an important decision for the community to make about workflow: do you want approved people to edit the files directly? Direct access is similar to Google Docs, low friction but you can have conflicts when multiple people edit the same page.
+- **Peter (2026-12-04)**: Yes, there should obviously be some rules around who gets to edit Lab documents (eg. BC+AI membership required? Minimum number of Lab attendance?)
+
+# Lab topics
 
 ## Code of ethics
 **Fiann (2026-12-03)**: 
@@ -22,6 +25,13 @@ I think we should focus specifically on the intersection of AI and Ethics in Can
 
 - **Darren (2026-12-03)**: Love the 100,000 goal. I'd be happy to help put together a hands-on local-AI session in 2027, with some of the many people in BC+AI who know this space well, to get us started on the first 100,000.
 
+## Lab website
+
+**Fiann (2026-12-04)**: 
+
+I talked to William and David last night about making a website for this group as a subdomain of BC+AI, similar to the MAC group at https://mac.bc-ai.ca/. We are still thinking about requirements and we will of course invite feedback. But we have a preference for storing the content as markdown in a github repo, so the website and the document repository should all use the same editing UI and the same hooks for AI tools.
+
+- **Peter (2026-12-04)**: Cool, if we do, let's use Github Pages to host it and serve it from a /docs or /website folder from the Ethical Futures Lab GH repo (so website content is treated as Lab records). I had reserved a spot for taking snapshots of our community webpage on the BC+AI website but this would be even better.
 
 ## Goal: Local model adoption
 
@@ -39,3 +49,8 @@ What of because of this group, 100,000 people now understand the value of their 
 **Catherine (2026-12-03)**:
 
 What of because of this group, Canada leads globally in an ethically literate population when it comes to knowledge and influence on AI issues, potential and perils?
+
+
+
+
+
