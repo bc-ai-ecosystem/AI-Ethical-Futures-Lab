@@ -11,6 +11,9 @@ We are experimenting with the best setup for document collaboration that maintai
 - **Fiann (2026-12-04)**: There is an important decision for the community to make about workflow: do you want approved people to edit the files directly? Direct access is similar to Google Docs, low friction but you can have conflicts when multiple people edit the same page.
 - **Peter (2026-12-04)**: Yes, there should obviously be some rules around who gets to edit Lab documents (eg. BC+AI membership required? Minimum number of Lab attendance?)
 
+### ToDo
+- Establish a method by which approved members can collaborate on a Markdown document hosted in this repo but by using more user-friendly interfaces for Markdown editing like Obsidian.
+
 # Lab topics
 
 ## Code of ethics
