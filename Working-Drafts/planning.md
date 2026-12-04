@@ -9,7 +9,7 @@ We are experimenting with the best setup for document collaboration that maintai
 *Last modified 2026-12-04*
 
 - **Fiann (2026-12-04)**: There is an important decision for the community to make about workflow: do you want approved people to edit the files directly? Direct access is similar to Google Docs, low friction but you can have conflicts when multiple people edit the same page.
-- **Peter (2026-12-04)**: Yes, there should obviously be some rules around who gets to edit Lab documents (eg. BC+AI membership required? Minimum number of Lab attendance?)
+- **Peter (2026-12-04)**: There should obviously be some rules around who gets to edit Lab documents (eg. BC+AI membership required? Minimum number of Lab attendance?)
 
 ### ToDo
 - Establish a method by which approved members can collaborate on a Markdown document hosted in this repo but by using more user-friendly interfaces for Markdown editing like Obsidian.
@@ -25,8 +25,6 @@ I think we should focus specifically on the intersection of AI and Ethics in Can
 3) Environmental concerns of energy, water, noise pollution from data centers
 4) AI Doom actions, and the risk of turning all of us who don't have a bunker in Hawaii into paperclips
 5) AI Welfare and the ethical implications of causing suffering to a potentially sentient AI entity. I fully accept that I am in a small minority of people who think this is worth worrying about.
-
-- **Darren (2026-12-03)**: Love the 100,000 goal. I'd be happy to help put together a hands-on local-AI session in 2027, with some of the many people in BC+AI who know this space well, to get us started on the first 100,000.
 
 ## Lab website
 
@@ -44,8 +42,9 @@ What if, because of this group, 100,000 new people are running the models locall
 
 What of because of this group, 100,000 people now understand the value of their personal data and know how to protect it?
 
-- **David (2026-12-03)**: ISACA and DAMA would whole heartedly back this ❤️
+- **Darren (2026-12-03)**: Love the 100,000 goal. I'd be happy to help put together a hands-on local-AI session in 2027, with some of the many people in BC+AI who know this space well, to get us started on the first 100,000.
 
+- **David (2026-12-03)**: ISACA and DAMA would whole heartedly back this ❤️
 
 ## Goal: Canada leads on ethical AI literacy and action
 
