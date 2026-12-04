@@ -2,7 +2,9 @@
 A shared working document to track ideas for projects, agenda items, guests, field trips, etc. 
 
 ## Status
-This is just a very rough initial working draft to serve as proof of concept for future document collaboration.
+This is just a very rough initial working draft to serve as proof of concept for future document collaboration. 
+
+We are experimenting with the best setup for document collaboration that maintains version integrity during active collaboration, integrates with our Lab records repo here on Github, and is user friendly-enough for members not familiar with Github.
 
 *Last modified 2026-12-04*
 
